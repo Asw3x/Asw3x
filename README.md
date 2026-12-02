@@ -38,6 +38,8 @@
 | Medium | 4.3 |
 | Low | 3.1 |
 
+Также 4 подтверждённые находки в Android-приложениях (duplicate): обход allowlist в WebView (×2), запись 2FA без подтверждения, клиентский спуфинг через exported Activity.
+
 **Standoff365** — [профиль](https://standoff365.com/profile/Asw3x/), 11 отчётов
 
 | Severity | CVSS | Цель |
